@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0540-single-element-in-a-sorted-array](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
 ## Math
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0009-palindrome-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -204,4 +206,28 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | ------- |
 | [0169-majority-element](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0229-majority-element-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
