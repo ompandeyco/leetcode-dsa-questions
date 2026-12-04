@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0443-string-compression](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [0905-sort-array-by-parity](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0905-sort-array-by-parity) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
