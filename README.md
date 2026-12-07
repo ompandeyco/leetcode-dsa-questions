@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0053-maximum-subarray](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Recursion
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0011-container-with-most-water) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
 |  |
 | ------- |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
