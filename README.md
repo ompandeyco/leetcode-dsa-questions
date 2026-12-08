@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0905-sort-array-by-parity](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0905-sort-array-by-parity) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2256-minimum-average-difference) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
