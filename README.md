@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0560-subarray-sum-equals-k](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | ------- |
 | [0054-spiral-matrix](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2295-replace-elements-in-an-array](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Pigeonhole Principle
 |  |
