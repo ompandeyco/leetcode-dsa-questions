@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [0905-sort-array-by-parity](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0905-sort-array-by-parity) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [2301-match-substring-after-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
