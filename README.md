@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0443-string-compression](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2301-match-substring-after-replacement) |
