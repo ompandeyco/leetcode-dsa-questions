@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0007-reverse-integer](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
@@ -342,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
