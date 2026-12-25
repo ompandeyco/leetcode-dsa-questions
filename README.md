@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0050-powx-n](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1201-ugly-number-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 | [0090-subsets-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0672-bulb-switcher-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1992-find-all-groups-of-farmland) |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created by Om.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/ompandeyco/leetcode-dsa-questions/tree/master/1992-find-all-groups-of-farmland) |
