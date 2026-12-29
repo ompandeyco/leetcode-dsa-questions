@@ -3,7 +3,6 @@ public:
     int maxProfit(int n, vector<vector<int>>& edges, vector<int>& score) {
         vector<int> pre(n, 0);
 
-       
         for (auto &e : edges) {
             int u = e[0];
             int v = e[1];
@@ -24,7 +23,7 @@ public:
 
             for (int v = 0; v < n; v++) {
 
-              
+    
                 if (mask & (1 << v)) continue;
 
              
